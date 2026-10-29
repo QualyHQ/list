@@ -10,7 +10,7 @@ permissions: {}
 
 jobs:
   upload-website:
-    uses: publicsuffix/publicsuffix.org/.github/workflows/deploy-site.yaml@main
+    uses: publicsuffix/publicsuffix.org/.github/workflows/deploy-site.yaml@79cb561ed46e278f62d18c38ab06e0b1f0c0f8f0 # main
     permissions:
       contents: read
       id-token: write
